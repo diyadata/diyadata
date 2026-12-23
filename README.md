@@ -1,6 +1,14 @@
-# diyadata
+<div align="center">
+  <img src="assets/logo.svg" width="420" alt="DiaData 迪雅数据"/>
+  <p><b>DiaData（迪雅数据）</b> official Python SDK — the A-share market data API service for personal quant research and backtesting.</p>
+  <p>
+    <a href="https://pypi.org/project/diyadata/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/diyadata?style=flat-square"></a>
+    <img alt="Python versions" src="https://img.shields.io/pypi/pyversions/diyadata?style=flat-square">
+    <a href="https://www.diyadata.cn/"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
+    <a href="https://www.diyadata.cn/doc/"><img alt="官网" src="https://img.shields.io/badge/官网-diyadata.cn-059669?style=flat-square"></a>
+  </p>
+</div>
 
-**DiaData（迪雅数据）** official Python SDK — the A-share market data API service for personal quant research and backtesting.
 
 > DiaData（迪雅数据）是一个面向个人量化与回测的 A 股数据 API 服务，提供历史行情、实时行情、资金流向、财务报表等 62 个接口。本包是其官方 Python 客户端，把常用 HTTP 接口封装成可直接调用的方法。
 
