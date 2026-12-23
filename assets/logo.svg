@@ -1,4 +1,4 @@
-<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DiaData 迪雅数据 — A股数据 API 官方 Python SDK">
+<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DiyaData 迪雅数据 — A股数据 API 官方 Python SDK">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1220"/>
@@ -50,7 +50,7 @@
   </g>
 
   <!-- 标题区 -->
-  <text x="188" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">DiaData</text>
+  <text x="188" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">DiyaData</text>
   <rect x="404" y="72" width="66" height="30" rx="15" fill="none" stroke="#3DDC97" stroke-width="1.5"/>
   <text x="437" y="93" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#3DDC97">SDK</text>
   <text x="190" y="142" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" fill="#9DB2C8" letter-spacing="1">迪雅数据 · A 股量化数据 API · 官方 Python 客户端</text>
