@@ -1,0 +1,24 @@
+# build artifacts
+dist/
+build/
+*.egg-info/
+src/*.egg-info/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# local secrets — apiToken 绝不入库
+.env
+*.local.py
+test_token.py
+
+# ide
+.idea/
+.vscode/
+
+# 内部文档不入公开仓库
+发布操作单.md
+官网回链改动稿*.md
