@@ -1,29 +1,58 @@
-<svg width="420" height="120" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DiaData 迪雅数据">
+<svg width="880" height="220" viewBox="0 0 880 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DiaData 迪雅数据 — A股数据 API 官方 Python SDK">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f172a"/>
-      <stop offset="1" stop-color="#1e293b"/>
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.6" stop-color="#0F1B2D"/>
+      <stop offset="1" stop-color="#13233A"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#34d399"/>
-      <stop offset="1" stop-color="#059669"/>
+    <linearGradient id="em" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3DDC97"/>
+      <stop offset="1" stop-color="#0B9E6E"/>
     </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3DDC97" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3DDC97" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1E3A5F" stroke-width="1" opacity="0.35"/>
+    </pattern>
   </defs>
-  <rect x="2" y="2" width="416" height="116" rx="20" fill="url(#bg)"/>
-  <rect x="2" y="2" width="416" height="116" rx="20" fill="none" stroke="#334155" stroke-width="1.5"/>
 
-  <!-- K线图元 -->
-  <g>
-    <line x1="58" y1="30" x2="58" y2="62" stroke="url(#accent)" stroke-width="3"/>
-    <rect x="51" y="36" width="14" height="20" rx="2" fill="url(#accent)"/>
-    <line x1="84" y1="22" x2="84" y2="58" stroke="#64748b" stroke-width="3"/>
-    <rect x="77" y="28" width="14" height="22" rx="2" fill="#64748b"/>
-    <line x1="110" y1="34" x2="110" y2="70" stroke="url(#accent)" stroke-width="3"/>
-    <rect x="103" y="42" width="14" height="20" rx="2" fill="url(#accent)"/>
+  <rect width="880" height="220" rx="24" fill="url(#bg)"/>
+  <rect width="880" height="220" rx="24" fill="url(#grid)"/>
+  <rect width="880" height="4" rx="2" fill="url(#em)" opacity="0.9"/>
+
+  <!-- 右侧抽象K线（装饰，低透明度） -->
+  <g opacity="0.22">
+    <line x1="600" y1="150" x2="600" y2="58" stroke="#3DDC97" stroke-width="4"/>
+    <rect x="588" y="72" width="24" height="52" rx="4" fill="#3DDC97"/>
+    <line x1="648" y1="120" x2="648" y2="34" stroke="#4B6478" stroke-width="4"/>
+    <rect x="636" y="52" width="24" height="44" rx="4" fill="#4B6478"/>
+    <line x1="696" y1="140" x2="696" y2="50" stroke="#3DDC97" stroke-width="4"/>
+    <rect x="684" y="66" width="24" height="48" rx="4" fill="#3DDC97"/>
+    <line x1="744" y1="110" x2="744" y2="24" stroke="#4B6478" stroke-width="4"/>
+    <rect x="732" y="40" width="24" height="46" rx="4" fill="#4B6478"/>
+    <line x1="792" y1="130" x2="792" y2="40" stroke="#3DDC97" stroke-width="4"/>
+    <rect x="780" y="56" width="24" height="50" rx="4" fill="#3DDC97"/>
+    <path d="M 570 118 L 620 92 L 670 104 L 720 66 L 770 84 L 830 48" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="830" cy="48" r="5" fill="#3DDC97"/>
   </g>
 
-  <!-- 主标 -->
-  <text x="140" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#f8fafc" letter-spacing="1">DiaData</text>
-  <!-- 副标 -->
-  <text x="142" y="94" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17" fill="#94a3b8" letter-spacing="6">迪雅数据 · A股数据 API</text>
+  <!-- 左侧图标 -->
+  <rect x="48" y="52" width="104" height="104" rx="24" fill="url(#em)"/>
+  <g>
+    <line x1="80" y1="112" x2="80" y2="82" stroke="#06281C" stroke-width="5" stroke-linecap="round"/>
+    <rect x="72" y="90" width="16" height="16" rx="3" fill="#06281C"/>
+    <line x1="102" y1="132" x2="102" y2="76" stroke="#06281C" stroke-width="5" stroke-linecap="round"/>
+    <rect x="94" y="86" width="16" height="20" rx="3" fill="#06281C"/>
+    <line x1="124" y1="118" x2="124" y2="88" stroke="#06281C" stroke-width="5" stroke-linecap="round"/>
+    <rect x="116" y="94" width="16" height="16" rx="3" fill="#06281C"/>
+  </g>
+
+  <!-- 标题区 -->
+  <text x="188" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">DiaData</text>
+  <rect x="404" y="72" width="66" height="30" rx="15" fill="none" stroke="#3DDC97" stroke-width="1.5"/>
+  <text x="437" y="93" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#3DDC97">SDK</text>
+  <text x="190" y="142" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="19" fill="#9DB2C8" letter-spacing="1">迪雅数据 · A 股量化数据 API · 官方 Python 客户端</text>
+  <text x="190" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#5B7288" letter-spacing="0.5">62 interfaces · RESTful · pip install diyadata</text>
 </svg>
