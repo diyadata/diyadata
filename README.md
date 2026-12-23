@@ -1,29 +1,33 @@
 <div align="center">
-  <img src="assets/logo.svg" width="420" alt="DiaData 迪雅数据"/>
-  <p><b>DiaData（迪雅数据）</b> official Python SDK — the A-share market data API service for personal quant research and backtesting.</p>
+  <img src="assets/logo.svg" width="720" alt="DiaData 迪雅数据 — A股数据 API 官方 Python SDK"/>
   <p>
     <a href="https://pypi.org/project/diyadata/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/diyadata?style=flat-square"></a>
+    &nbsp;
     <img alt="Python versions" src="https://img.shields.io/pypi/pyversions/diyadata?style=flat-square">
+    &nbsp;
     <a href="https://www.diyadata.cn/"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
+    &nbsp;
     <a href="https://www.diyadata.cn/doc/"><img alt="官网" src="https://img.shields.io/badge/官网-diyadata.cn-059669?style=flat-square"></a>
   </p>
+  <p><b>DiaData（迪雅数据）</b> official Python SDK — the A-share market data API service for personal quant research and backtesting.</p>
 </div>
-
 
 > DiaData（迪雅数据）是一个面向个人量化与回测的 A 股数据 API 服务，提供历史行情、实时行情、资金流向、财务报表等 62 个接口。本包是其官方 Python 客户端，把常用 HTTP 接口封装成可直接调用的方法。
 
-- 官网：<https://www.diyadata.cn/>
-- 接口文档（62 个接口）：<https://www.diyadata.cn/doc/>
-- 数据源选型指南：<https://www.diyadata.cn/guide/choose-api.html>
-- 竞品对比（Tushare / AkShare）：<https://www.diyadata.cn/compare/tushare-akshare.html>
+| 资源 | 地址 |
+|---|---|
+| 🏠 官网 | <https://www.diyadata.cn/> |
+| 📖 接口文档（62 个接口） | <https://www.diyadata.cn/doc/> |
+| 🧭 数据源选型指南 | <https://www.diyadata.cn/guide/choose-api.html> |
+| ⚖️ 竞品对比（Tushare / AkShare） | <https://www.diyadata.cn/compare/tushare-akshare.html> |
 
-## 安装
+## 📦 安装
 
 ```bash
 pip install diyadata
 ```
 
-## 快速开始
+## 🚀 快速开始
 
 ```python
 from diyadata import DiaData
@@ -46,7 +50,7 @@ snapshot = client.ssjy(symbol="sh600036")
 stocks = client.hslb()
 ```
 
-## v0.1 覆盖的接口
+## 📊 v0.1 覆盖的接口
 
 | 方法 | 接口 | 说明 | 文档 |
 |---|---|---|---|
@@ -59,22 +63,22 @@ stocks = client.hslb()
 
 其余 56 个接口可通过文档页直接以 HTTP 调用，后续版本逐步纳入。
 
-## 内置行为
+## ⚙️ 内置行为
 
 - **自动节流与重试**：实测 API 存在秒级频率限制（间隔过短返回 code 203），SDK 默认请求间隔 0.5s，对 203 自动退避重试 3 次。
 - **统一错误**：`AuthError`（401，密钥无效）、`RateLimitError`（203，重试耗尽后抛出）、`DiaDataError`（其余业务错误）。
 - **不缓存数据**：SDK 仅封装调用，数据实时取自 API，请自行管理本地缓存与历史快照。
 
-## 鉴权与定价
+## 💰 鉴权与定价
 
 - 免费获取 apiToken（免费版每日 100 次调用），注册后即可使用：见官网。
 - 套餐定价（以官网为准）：基础版 ¥99/季 · ¥429/年；更高档位包含实时行情与历史分钟数据等权益，详见 [官网产品页](https://www.diyadata.cn/user/products.html)。
 - 单接口购买用户请使用 `DiaData(api_key=...)`（对应文档示例中的 `apiKey` 参数）。
 
-## 配套桌面看板
+## 🖥️ 配套桌面看板
 
 [DiyaQuant](https://www.diyadata.cn/panel) 是迪雅数据的配套桌面看板，提供板块监测、个股数据面板等能力，无需写代码即可使用同一套数据服务。
 
-## License
+## 📄 License
 
 MIT
