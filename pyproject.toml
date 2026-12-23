@@ -37,6 +37,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://www.diyadata.cn/"
 Documentation = "https://www.diyadata.cn/doc/"
+"Source (GitHub)" = "https://github.com/diyadata/diyadata"
 "API Guide (选型指南)" = "https://www.diyadata.cn/guide/choose-api.html"
 
 [tool.setuptools.packages.find]
