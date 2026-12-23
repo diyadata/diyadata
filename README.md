@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" width="720" alt="DiyaData 迪雅数据 — A股数据 API 官方 Python SDK"/>
+  <img src="assets/banner.png" width="720" alt="DiyaData 迪雅数据 — A股/港股/美股行情数据接口平台 · 量化数据 API 官方 Python SDK"/>
   <p>
     <a href="https://pypi.org/project/diyadata/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/diyadata?style=flat-square"></a>
     &nbsp;
