@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diyadata"
+version = "0.1.1"
+description = "DiaData (迪雅数据) official Python SDK — A-share market data API for personal quant & backtesting"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    { name = "DiaData (迪雅数据)" },
+]
+keywords = [
+    "diyadata", "迪雅数据", "A股", "quant", "量化", "stock data",
+    "market data", "backtesting", "finance", "china stock",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "requests>=2.25",
+]
+
+[project.urls]
+Homepage = "https://www.diyadata.cn/"
+Documentation = "https://www.diyadata.cn/doc/"
+"API Guide (选型指南)" = "https://www.diyadata.cn/guide/choose-api.html"
+
+[tool.setuptools.packages.find]
+where = ["src"]
