@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" width="720" alt="DiaData 迪雅数据 — A股数据 API 官方 Python SDK"/>
+  <img src="assets/logo.svg" width="720" alt="DiyaData 迪雅数据 — A股数据 API 官方 Python SDK"/>
   <p>
     <a href="https://pypi.org/project/diyadata/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/diyadata?style=flat-square"></a>
     &nbsp;
@@ -9,10 +9,10 @@
     &nbsp;
     <a href="https://www.diyadata.cn/doc/"><img alt="官网" src="https://img.shields.io/badge/官网-diyadata.cn-059669?style=flat-square"></a>
   </p>
-  <p><b>DiaData（迪雅数据）</b> official Python SDK — the A-share market data API service for personal quant research and backtesting.</p>
+  <p><b>DiyaData（迪雅数据）</b> official Python SDK — the A-share market data API service for personal quant research and backtesting.</p>
 </div>
 
-> DiaData（迪雅数据）是一个面向个人量化与回测的 A 股数据 API 服务，提供历史行情、实时行情、资金流向、财务报表等 62 个接口。本包是其官方 Python 客户端，把常用 HTTP 接口封装成可直接调用的方法。
+> DiyaData（迪雅数据）是一个面向个人量化与回测的 A 股数据 API 服务，提供历史行情、实时行情、资金流向、财务报表等 62 个接口。本包是其官方 Python 客户端，把常用 HTTP 接口封装成可直接调用的方法。
 
 | 资源 | 地址 |
 |---|---|
@@ -30,10 +30,10 @@ pip install diyadata
 ## 🚀 快速开始
 
 ```python
-from diyadata import DiaData
+from diyadata import DiyaData
 
 # 套餐用户传 api_token；单接口购买用户传 api_key（参数名大小写敏感）
-client = DiaData(api_token="你的apiToken")
+client = DiyaData(api_token="你的apiToken")
 
 # A股历史交易数据（前复权日线）
 data = client.lsjy(
@@ -66,14 +66,14 @@ stocks = client.hslb()
 ## ⚙️ 内置行为
 
 - **自动节流与重试**：实测 API 存在秒级频率限制（间隔过短返回 code 203），SDK 默认请求间隔 0.5s，对 203 自动退避重试 3 次。
-- **统一错误**：`AuthError`（401，密钥无效）、`RateLimitError`（203，重试耗尽后抛出）、`DiaDataError`（其余业务错误）。
+- **统一错误**：`AuthError`（401，密钥无效）、`RateLimitError`（203，重试耗尽后抛出）、`DiyaDataError`（其余业务错误）。
 - **不缓存数据**：SDK 仅封装调用，数据实时取自 API，请自行管理本地缓存与历史快照。
 
 ## 💰 鉴权与定价
 
 - 免费获取 apiToken（免费版每日 100 次调用），注册后即可使用：见官网。
 - 套餐定价（以官网为准）：基础版 ¥99/季 · ¥429/年；更高档位包含实时行情与历史分钟数据等权益，详见 [官网产品页](https://www.diyadata.cn/user/products.html)。
-- 单接口购买用户请使用 `DiaData(api_key=...)`（对应文档示例中的 `apiKey` 参数）。
+- 单接口购买用户请使用 `DiyaData(api_key=...)`（对应文档示例中的 `apiKey` 参数）。
 
 ## 🖥️ 配套桌面看板
 
